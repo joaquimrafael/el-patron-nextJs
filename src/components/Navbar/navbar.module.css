@@ -61,9 +61,8 @@
   }
 
   .navbarContainer a {
-    width: 10vh;
-    min-width: 3rem;
-    max-width: 5rem;
+    width: auto;
+    white-space: nowrap;
   }
 
   .navbarContainer nav ul {
@@ -78,15 +77,16 @@
   }
 
   .navbarLink {
-    padding: 0.5rem;
-    transition: all 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.3rem;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
   }
 
   .navbarLink:hover {
-    display: flex;
-    align-items: center;
-    border-radius: 0.3rem;
-
     background-color: var(--brown-normal-hover);
   }
 }
