@@ -9,7 +9,7 @@
 const team = [
   {
     id: "matheus-sanches",
-    name: "Matheus-Sanches",
+    name: "Matheus Sanches",
     role: "Barbeiro Junior",
     image: "/imgs/matheus.png",
   },
