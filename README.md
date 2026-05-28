@@ -234,6 +234,23 @@ src/
 
 ---
 
+## Caráter Extensionista
+
+O projeto mantém o foco extensionista do Projeto 1: o site não é uma aplicação fictícia, mas sim um produto desenvolvido para a **El Patron**, uma barbearia real, atendendo um público-alvo concreto e gerando impacto direto na comunidade em que o estabelecimento opera.
+
+**Público-alvo.** Clientes atuais e potenciais da barbearia, homens que buscam serviços de corte, barba e acabamento na região onde a El Patron está instalada. O conteúdo (linguagem, catálogo de cortes, apresentação da equipe, localização e canal de contato) é pensado para esse perfil e para facilitar a tomada de decisão antes do atendimento.
+
+**Impacto na comunidade.** Pequenos negócios locais frequentemente dependem apenas de redes sociais para divulgação, o que limita a descoberta orgânica e a credibilidade percebida. Ao entregar à El Patron um site próprio, o projeto contribui para:
+
+- aumentar a visibilidade da barbearia em buscas e indicações;
+- permitir que o cliente conheça previamente os tipos de corte oferecidos e a equipe de profissionais;
+- profissionalizar a apresentação do negócio sem dependência exclusiva de plataformas pagas;
+- servir de referência para outros estabelecimentos da região que enfrentam o mesmo desafio de presença digital.
+
+A migração para Next.js reforça esse caráter extensionista: o catálogo de cortes deixa de ser HTML estático e passa a ser alimentado dinamicamente pela `hairstyle-api`, de forma que novos cortes possam ser cadastrados pela barbearia sem qualquer alteração no código da interface — o site evolui junto com o negócio, em vez de exigir uma nova entrega a cada mudança de cardápio.
+
+---
+
 ## Aprendizados
 
 Resumo do que ficou claro ao longo da migração para Next.js:

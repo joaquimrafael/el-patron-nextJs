@@ -6,13 +6,11 @@
  * Erick Guilherme de Macedo Cabral — 10419996
  */
 
-/* MAIN */
 .main {
   display: flex;
   flex-direction: column;
 }
 
-/*  SEÇÕES — espaçamento padrão  */
 .main section {
   padding: 2rem 1rem;
 }
@@ -21,7 +19,6 @@
   width: 12rem;
 }
 
-/*  .home — HERO */
 .home {
   background-color: var(--brown-darker);
   display: flex;
@@ -39,7 +36,6 @@
   object-fit: contain;
 }
 
-/* .about — SOBRE NÓS */
 .about {
   padding: 1rem;
 
@@ -75,7 +71,6 @@
   color: var(--silver-normal);
 }
 
-/* .structure — ESTRUTURA / GALERIA */
 .structure {
   display: flex;
   flex-direction: column;
@@ -101,7 +96,6 @@
   display: flex;
 }
 
-/* .services — SERVIÇOS */
 .services {
   display: flex;
   flex-direction: column;
@@ -151,7 +145,6 @@
   justify-content: center;
 }
 
-/* .contactUs — FALE CONOSCO */
 .contactUs {
   display: flex;
   flex-direction: column;
@@ -182,7 +175,6 @@
   margin-top: 1rem;
 }
 
-/* .localization — LOCALIZAÇÃO */
 .localization {
   display: flex;
   flex-direction: column;
@@ -266,7 +258,6 @@
     max-width: 70rem;
   }
 
-  /* About: imagem e texto lado a lado */
   .aboutArticleCard {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: auto;
@@ -280,7 +271,6 @@
     max-width: 70rem;
   }
 
-  /* Serviços: 3 cards lado a lado */
   .services > div {
     flex-direction: row;
   }
@@ -293,7 +283,6 @@
     gap: 1rem;
   }
 
-  /* .localization — LOCALIZAÇÃO */
   .localization {
     display: flex;
     flex-direction: column;
