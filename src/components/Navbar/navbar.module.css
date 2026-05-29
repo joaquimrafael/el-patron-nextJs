@@ -57,6 +57,7 @@
   .navbarContainer nav {
     display: flex;
     margin: 0;
+    width: 100%;
     max-width: 100vw;
   }
 
@@ -66,10 +67,11 @@
   }
 
   .navbarContainer nav ul {
-    width: 100vw;
+    width: 100%;
     flex-direction: row;
-    gap: 1rem;
-    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    justify-content: center;
   }
 
   .navbarContainer nav ul li a {
